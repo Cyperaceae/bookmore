@@ -7,9 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Fixed
+## [2.4.0] - 2026-12-17
+
+### Added
 
 - Added support for both `goodreads.com` and `www.goodreads.com` URLs after Goodreads introduced both hostnames without automatic redirects.
+
+### Changed
+
+- Renamed quick-access buttons to `web-lib(ISBN)` and `web-lib(Title)`.
+- Updated search endpoint path from `/search?` to `/s?`.
+- Updated options page and documentation references to Web Mirror Library.
 
 ## [2.3.0] - 2026-07-14
 
@@ -31,5 +39,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cleaned up unused local variables and storage keys (`STORAGE_KEYS`) from content scripts.
 - Merged duplicate `chrome.runtime.onInstalled` listeners in Chrome background worker.
 
-[Unreleased]: https://github.com/Cyperaceae/bookmore/compare/v2.3.0...HEAD
+[Unreleased]: https://github.com/Cyperaceae/bookmore/compare/v2.4.0...HEAD
+[2.4.0]: https://github.com/Cyperaceae/bookmore/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/Cyperaceae/bookmore/releases/tag/v2.3.0

@@ -2,7 +2,7 @@
 
 ![release](https://img.shields.io/github/v/release/Cyperaceae/bookmore)
 
-Quick-access buttons for Anna's Archive (ISBN/title search) and Libby (copies title) on Goodreads, StoryGraph, Douban and NeoDB.
+Quick-access buttons for Web Mirror Library (ISBN/title search) and Libby (copies title) on Goodreads, StoryGraph, Douban and NeoDB.
 
 🔗 [Landing page](https://bookmore.pages.dev/)
 
@@ -34,7 +34,7 @@ Install directly from [Greasy Fork](https://greasyfork.org/en/scripts/558501-boo
 
 ## Features
 
-- **Anna's Archive Quick-Access**: Automatically builds ISBN and title search buttons next to the book details on Goodreads, StoryGraph, Douban, and NeoDB.
+- **Web Mirror Library Quick-Access**: Automatically builds ISBN and title search buttons next to the book details on Goodreads, StoryGraph, Douban, and NeoDB.
 - **Libby Clipboard Copying**: Clicking the Libby button copies the cleaned book title directly to your clipboard and opens the Libby search tab.
 - **Dynamic Mirror Sync**: Automatic background synchronization with a worker to fetch the best available mirror library domains.
 - **Fastest Mirror Race**: Actively health-checks mirror URLs in the background and prioritizes the fastest responding working domain.

@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Book More
 // @namespace    https://example.com/
-// @version      2.3.0
-// @description  Adds quick-access buttons for Anna's Archive and Libby on Douban, NeoDb, Goodreads, and StoryGraph. Settings panel included.
+// @version      2.4.0
+// @description  Adds quick-access buttons for Web Mirror Library and Libby on Douban, NeoDb, Goodreads, and StoryGraph. Settings panel included.
 // @author       cccccc
 // @match        *://neodb.social/book/*
 // @match        *://book.douban.com/subject/*
@@ -146,7 +146,7 @@
   }
 
   /**
-   * Return the URL to use for Anna's Archive searches.
+   * Return the URL to use for Web Mirror Library searches.
    * Priority: custom URL → first cached remote URL → fresh sync.
    */
   async function getEffectiveUrl() {
@@ -218,8 +218,8 @@
 
     const base = baseUrl.replace(/\/$/, '');
     return {
-      annaIsbn: isbn ? `${base}/search?q=${encodeURIComponent(isbn)}` : null,
-      annaTitle: title ? `${base}/search?q=${encodeURIComponent(title)}` : null,
+      webLibIsbn: isbn ? `${base}/s?q=${encodeURIComponent(isbn)}` : null,
+      webLibTitle: title ? `${base}/s?q=${encodeURIComponent(title)}` : null,
     };
   }
 
@@ -829,10 +829,10 @@
       wrapper.appendChild(node);
     };
 
-    if (links?.annaIsbn)
-      addBtn(makeButton('Anna (ISBN)', links.annaIsbn, active.buttonClass, active.hover));
-    if (links?.annaTitle)
-      addBtn(makeButton('Anna (Title)', links.annaTitle, active.buttonClass, active.hover));
+    if (links?.webLibIsbn)
+      addBtn(makeButton('web-lib(ISBN)', links.webLibIsbn, active.buttonClass, active.hover));
+    if (links?.webLibTitle)
+      addBtn(makeButton('web-lib(Title)', links.webLibTitle, active.buttonClass, active.hover));
 
     addBtn(makeLibbyButton(title, active.buttonClass, active.hover));
 

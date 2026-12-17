@@ -43,8 +43,8 @@
     const cleanBaseUrl = baseUrl.replace(/\/$/, '');
 
     return {
-      annaIsbn: isbn ? `${cleanBaseUrl}/search?q=${isbn}` : null,
-      annaTitle: `${cleanBaseUrl}/search?q=${encodeURIComponent(title)}`,
+      webLibIsbn: isbn ? `${cleanBaseUrl}/s?q=${isbn}` : null,
+      webLibTitle: `${cleanBaseUrl}/s?q=${encodeURIComponent(title)}`,
       libby: 'https://libbyapp.com/search'
     };
   }
@@ -318,8 +318,8 @@
       wrapper.appendChild(node);
     };
 
-    if (links.annaIsbn) addBtn(makeButton('Anna (ISBN)', links.annaIsbn));
-    addBtn(makeButton('Anna (Title)', links.annaTitle));
+    if (links.webLibIsbn) addBtn(makeButton('web-lib(ISBN)', links.webLibIsbn));
+    addBtn(makeButton('web-lib(Title)', links.webLibTitle));
     addBtn(makeLibbyButton(title));
 
     if (wrapper !== container) container.appendChild(wrapper);
