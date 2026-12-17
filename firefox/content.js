@@ -152,9 +152,8 @@
       },
       buttonClass: 'bm-btn-douban'
     },
-
     goodreads: {
-      match: /^https:\/\/www\.goodreads\.com\/(?:[^/]+\/)?book\//,
+      match: /^https:\/\/(?:www\.)?goodreads\.com\/(?:[^/]+\/)?book\//,
       insertTarget() {
         const h = document.querySelector('#bookTitle') ||
           document.querySelector('h1');

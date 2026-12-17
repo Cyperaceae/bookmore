@@ -14,11 +14,13 @@
     "clipboardWrite"
   ],
   "host_permissions": [
-    "https://neodb.social/book/*",
-    "https://book.douban.com/subject/*",
-    "https://www.goodreads.com/book/*",
-    "https://www.goodreads.com/*/book/*",
-    "https://app.thestorygraph.com/books/*",
+    "*://neodb.social/book/*",
+    "*://book.douban.com/subject/*",
+    "*://*.goodreads.com/book/*",
+    "*://*.goodreads.com/*/book/*",
+    "*://goodreads.com/book/*",
+    "*://goodreads.com/*/book/*",
+    "*://app.thestorygraph.com/books/*",
     "https://tiny-leaf-4d57.cccccccccccc.workers.dev/*"
   ],
   "background": {
@@ -29,11 +31,13 @@
   "content_scripts": [
     {
       "matches": [
-        "https://neodb.social/book/*",
-        "https://book.douban.com/subject/*",
-        "https://www.goodreads.com/book/*",
-        "https://www.goodreads.com/*/book/*",
-        "https://app.thestorygraph.com/books/*"
+        "*://neodb.social/book/*",
+        "*://book.douban.com/subject/*",
+        "*://*.goodreads.com/book/*",
+        "*://*.goodreads.com/*/book/*",
+        "*://goodreads.com/book/*",
+        "*://goodreads.com/*/book/*",
+        "*://app.thestorygraph.com/books/*"
       ],
       "js": [
         "content.js"

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Added support for both `goodreads.com` and `www.goodreads.com` URLs after Goodreads introduced both hostnames without automatic redirects.
+
 ## [2.3.0] - 2026-07-14
 
 ### Added

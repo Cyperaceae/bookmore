@@ -4,11 +4,13 @@
 // @version      2.3.0
 // @description  Adds quick-access buttons for Anna's Archive and Libby on Douban, NeoDb, Goodreads, and StoryGraph. Settings panel included.
 // @author       cccccc
-// @match        https://neodb.social/book/*
-// @match        https://book.douban.com/subject/*
-// @match        https://www.goodreads.com/book/*
-// @match        https://www.goodreads.com/*/book/*
-// @match        https://app.thestorygraph.com/books/*
+// @match        *://neodb.social/book/*
+// @match        *://book.douban.com/subject/*
+// @match        *://*.goodreads.com/book/show/*
+// @match        *://*.goodreads.com/*/book/show/*
+// @match        *://goodreads.com/book/*
+// @match        *://goodreads.com/*/book/*
+// @match        *://app.thestorygraph.com/books/*
 // @grant        GM_xmlhttpRequest
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -510,7 +512,7 @@
     },
 
     goodreads: {
-      match: /^https:\/\/www\.goodreads\.com\/(?:[^/]+\/)?book\//,
+      match: /^https:\/\/(?:www\.)?goodreads\.com\/(?:[^/]+\/)?book\//,
       insertTarget() {
         const h = document.querySelector('#bookTitle') ||
           document.querySelector('h1');
